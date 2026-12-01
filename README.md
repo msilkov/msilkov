@@ -1,55 +1,36 @@
 # Mikhail Silkov
 
-**Senior Full-Stack / Product Engineer** · React · TypeScript · Node.js · GraphQL
-
-I take a business problem, break it down to a technical solution, and ship it. Three years of commercial product work at RoofBuddy, a SaaS marketplace, plus about five years in web overall. Heading toward tech lead / solution architect.
-
----
+**Senior Full-Stack Engineer at RoofBuddy** · React · TypeScript · Node.js · GraphQL
 
 ## About
 
-I usually own a task from framing the solution through launch and the stabilization after. Not just React and TypeScript. I also work on the backend in Node.js and GraphQL, and spend a lot of time in product logic, CRM, and team process.
+I help product teams turn manual work into tools people can use every day. My background in aviation procurement taught me to understand how people do the work before deciding what to build. I talk to the people who will use a feature and take it through release and follow-up fixes.
 
-Currently at RoofBuddy, working on:
-- React / Next.js applications
-- GraphQL integrations with Apollo
-- An internal CRM built from scratch
-- Production stability and performance
-- AI-assisted engineering and multi-agent code review
+I’ve been building a New Zealand roofing marketplace and a B2B SaaS platform at RoofBuddy since April 2023. I became a Senior Full-Stack Engineer in February 2025.
 
----
+## What I work on
 
-## Core Stack
+- Build marketplace and CRM features with React, TypeScript, Node.js, and GraphQL.
+- Run releases through GitHub Actions and troubleshoot production issues in Google Cloud, including performance and access control.
+- Review code, write unit and end-to-end tests, and document technical decisions. I use AI to investigate tasks, review code, and automate routine work.
 
-- **Frontend:** React, Next.js, TypeScript, SSR / SSG / ISR / CSR
-- **Backend:** Node.js, GraphQL resolvers, Express, REST
-- **Data:** Apollo Client, PostgreSQL
-- **Infra:** Docker, CI/CD with GitHub Actions and GitLab CI, Git
-- **Quality:** Jest, Cypress, performance analysis, code review, RBAC
+## Selected work
 
----
+- **FenceBuddy launch.** Helped launch a second brand from the shared RoofBuddy codebase. Designed data isolation and configured separate databases, secrets, storage, and CRM deployment. The team verified that website enquiries reached the CRM. After launch, the company reported its first two sales through the system.
+- **Guardian Steel orders.** Moved order intake from email to the CRM. Built a form for roofers, fetched current prices through GraphQL, and automated order creation. The CRM recorded 160 orders from 1 September to 25 November 2026.
+- **Retool migration.** Led the migration of 6 of 8 Retool tabs to the internal CRM. Built core workflows for companies, users, roofer lists, and files, along with a shared GraphQL API layer.
+- **Self-service portfolio uploads.** Built photo uploads with Cloudflare Images and a moderation queue in the CRM. Applied the 100-photo quota only to self-service uploads so six companies with more than 100 existing photos could keep adding to their portfolios.
+- **Transactional email migration.** Built a catalog of 36 React Email templates for RoofBuddy and FenceBuddy. Migrated sending in stages, kept Mailjet for delivery, and removed the fallback after retiring the old templates.
+- **Marketplace reviews and ratings.** Updated the database schema and GraphQL resolver, added a recalculation of average scores by category, and updated the interface to show customers aggregate ratings.
 
-## Selected Work
+## Core stack
 
-### Platform & Architecture
-- **BuddyKit**, a GraphQL hooks library. It became the team's single layer between frontend and API: less duplication, faster CRM features.
-- **A Node.js backend proxy** for an external GraphQL API. Hid the API keys and closed CORS.
-- **Retool to native CRM.** Led the move onto our own CRM in React and Node.js/GraphQL, so the business no longer depends on an outside tool. Data integrity held.
-
-### Product Delivery
-- **Guardian Steel Orders**, start to finish: lists, filters, detail views, CRM link. A manual email process became a managed system.
-- **Company reviews and ratings**, rebuilt. New DB schema, recalculations, new UI. More transparency on the platform.
-- **The 2024 RoofBuddy redesign** and the customer/roofer dashboards. I argued for the product idea behind the UI, not just built it.
-
-### Reliability & Ownership
-- Reviewed an AI-generated CRM overhaul of about 410 files and 18k lines. Caught two critical data-loss bugs plus nine more candidates, then split the work into a 16-PR plan rated by risk.
-- Health-checks, error classification, RBAC and re-render fixes, performance analysis through Query Insights.
-- Lowered the team's bus factor with Confluence docs, DACI and how-to guides. Mentored a junior engineer.
-
----
+- **Frontend:** React, Next.js, TypeScript
+- **Backend and data:** Node.js, GraphQL, REST APIs, PostgreSQL
+- **Delivery and quality:** GitHub Actions, Google Cloud, Docker Compose, Jest, unit and end-to-end testing
 
 ## Contact
 
-- Telegram: [@msilkov](https://t.me/msilkov)
-- LinkedIn: [in/msilkov](https://linkedin.com/in/msilkov)
-- Email: silkov.michael@yandex.ru
+- [Telegram](https://t.me/msilkov)
+- [LinkedIn](https://www.linkedin.com/in/msilkov/)
+- [Email](mailto:silkov.michael@yandex.ru)
